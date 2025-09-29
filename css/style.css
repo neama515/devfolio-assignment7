@@ -1,0 +1,780 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+span i {
+    color: white;
+    font-size: 28px;
+}
+
+.navbar button {
+    outline: none;
+}
+
+body {
+    font-family: system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        "Helvetica Neue",
+        "Noto Sans",
+        "Liberation Sans",
+        Arial,
+        sans-serif,
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji";
+    position: relative;
+}
+
+a.bottom-right {
+    background-color: rgb(0, 120, 255);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9;
+
+}
+
+
+a.bottom-right i {
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    position: relative;
+    bottom: 3px;
+}
+
+.navbar-nav li {
+    position: relative;
+}
+
+a.nav-link::before {
+    content: "";
+    width: 0%;
+    background-color: white;
+    height: 1px;
+    position: absolute;
+    bottom: 0;
+    transition: width 0.5s;
+}
+
+.nav-item {
+    color: white;
+}
+
+a.active::before {
+    content: "";
+    width: 60%;
+    background-color: white;
+    height: 1px;
+    position: absolute;
+    bottom: 0;
+    transition: width 0.5s;
+}
+
+/* a.u::before {
+    content: "";
+    width: 60%;
+    background-color: white;
+    height: 1px;
+    position: absolute;
+    bottom: 0;
+    transition: width 0.5s;
+} */
+
+a.nav-link:hover::before {
+    width: 60%;
+
+}
+
+a.navbar-brand {
+    font-weight: 600;
+    Color: rgb(255, 255, 255);
+    font-size: 28px;
+    line-height: 34px;
+}
+
+ul li.nav-item a {
+    font-weight: 600;
+    Color: rgb(255, 255, 255);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+nav ul li ul li a.dropdown-item {
+    color: #4e4e4e;
+    font-size: 14px;
+}
+
+ul li a.a2 {
+    color: #4e4e4e;
+    font-size: 13px;
+}
+
+.dropdown-toggle::after {
+    border-top: 0 solid;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    color: white;
+}
+
+.nav-link:focus,
+.nav-link:hover {
+    color: inherit;
+}
+
+/* body:has(#home:target) .navbar ul li:nth-child(1) a::before {
+    width: 60%;
+}
+
+body:has(#about:target) .navbar ul li:nth-child(2) a::before {
+    width: 60%;
+}
+
+body:has(#chefs:target) .navbar ul li:nth-child(1) a::before {
+    width: 0%;
+}
+body:has(#services:target) .navbar ul li:nth-child(3) a::before {
+    width: 60%;
+}
+
+body:has(#gallery:target) .navbar ul li:nth-child(1) a::before {
+    width: 0%;
+}
+body:has(#work:target) .navbar ul li:nth-child(4) a::before {
+    width: 60%;
+}
+
+body:has(#blog:target) .navbar ul li:nth-child(5) a::before {
+    width: 60%;
+}
+
+body:has(#contact:target) .navbar ul li:nth-child(7) a::before {
+    width: 60%;
+}
+
+body:has(#contact:target) .navbar ul li:nth-child(1) a::before {
+    width: 0%;
+} */
+
+.bg-body-tertiary {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+.home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5) 0% 100%), url(../images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    background-attachment: fixed;
+}
+
+.home .container h1 {
+    font-weight: 600;
+    Color: rgb(255, 255, 255);
+    font-size: 72px;
+    line-height: 86px;
+}
+
+.home .container span {
+    font-weight: 600;
+    Color: rgb(255, 255, 255);
+    font-size: 40px;
+    line-height: 60px;
+}
+
+.bg {
+    background-color: rgb(245, 245, 245);
+}
+
+.about {
+    background-color: rgb(245, 245, 245);
+}
+
+.about .container {
+    box-shadow: 1px 1px 10px 2px rgba(0, 0, 0, 0.2);
+}
+
+.content div ul li span {
+    font-weight: 600;
+    Color: rgb(30, 30, 30);
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.content div ul li {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+    padding: 12px 0;
+}
+
+.content p {
+    font-weight: 600;
+    Color: rgb(30, 30, 30);
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.content span {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+.progress-1 {
+    width: 85%;
+}
+
+.progress-2 {
+    width: 90%;
+}
+
+.content-2 h5 {
+    font-weight: 500;
+    Color: rgb(30, 30, 30);
+    font-size: 32px;
+    line-height: 38px;
+    position: relative;
+
+}
+
+.content-2 h5::after {
+    content: " ";
+    width: 103px;
+    height: 3px;
+    background-color: rgb(0, 120, 255);
+    position: absolute;
+    bottom: -10px;
+
+    left: 0px;
+}
+
+.about {
+    padding: 100px 0;
+}
+
+.services {
+    background-color: rgb(245, 245, 245);
+    padding: 20px 0;
+}
+
+.services .card {
+    box-shadow: 1px 1px 15px 1px rgba(109, 109, 109, 0.2);
+}
+
+.services-content h3 {
+    font-weight: 700;
+    Color: rgb(30, 30, 30);
+    font-size: 48px;
+    line-height: 58px;
+}
+
+.services-content h3::after {
+    content: " ";
+    width: 45px;
+    height: 5px;
+    background-color: rgb(0, 120, 255);
+    position: relative;
+    left: 48%;
+    top: 50px;
+
+}
+
+.services-content p {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.div-icon i {
+    font-size: 40px;
+    position: relative;
+    bottom: 5px;
+    transition: color 1s;
+}
+
+.card .div-icon {
+    width: 110px;
+    height: 110px;
+    border: 10px solid rgb(0, 120, 255);
+    transition: background-color 0.5s, border-color 0.5s;
+}
+
+h2.card-title {
+    font-weight: 500;
+    Color: rgb(30, 30, 30);
+    font-size: 22px;
+    line-height: 27px;
+    text-align: center;
+}
+
+.services p.card-text {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.card-1 {
+    border-radius: 20px;
+}
+
+.card-1:hover .div-icon {
+    background-color: rgb(0, 120, 255);
+    border-color: rgb(196, 220, 247);
+}
+
+.card-1:hover i {
+    color: white;
+}
+
+.numbers {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7) 0% 100%), url(../images/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.n-icon i {
+    font-size: 32px;
+    color: rgb(255, 255, 255);
+}
+
+.n-icon {
+    width: 80px;
+    height: 80px;
+    border: 10px solid rgb(205, 225, 248);
+    text-align: center;
+}
+
+.numbers .container .row {
+    padding: 135px 0;
+}
+
+.content-n p {
+    font-weight: 400;
+    Color: rgb(255, 255, 255);
+    font-size: 32px;
+    line-height: 48px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 0;
+    width: 100%;
+
+}
+
+.content-n {
+    text-align: center;
+}
+
+.content-n span {
+    font-weight: 400;
+    Color: rgb(255, 255, 255);
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+}
+
+/* portofolio */
+.portofolio {
+    background-color: rgb(245, 245, 245);
+}
+
+/* .portofolio .container {
+    padding: 64px 0 20px;
+} */
+
+.portofolio .card {
+    overflow: hidden;
+    box-shadow: 1px 1px 15px 1px rgba(109, 109, 109, 0.2);
+}
+
+.portofolio .card img {
+    transition: scale 1s ease;
+}
+
+.portofolio .card:hover img {
+    scale: 1.3;
+}
+
+.portofolio p.card-text {
+    font-weight: 500;
+    Color: rgb(30, 30, 30);
+    font-size: 19px;
+    line-height: 23px;
+    margin-top: 10px;
+}
+
+.portofolio-content h3 {
+    font-weight: 700;
+    Color: rgb(30, 30, 30);
+    font-size: 48px;
+    line-height: 58px;
+}
+
+.portofolio-content h3::after {
+    content: " ";
+    width: 45px;
+    height: 5px;
+    background-color: rgb(0, 120, 255);
+    position: relative;
+    left: 48%;
+    top: 50px;
+
+}
+
+.portofolio-content p {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.card-body div {
+    font-weight: 400;
+    Color: rgb(0, 120, 255);
+    font-size: 13px;
+    line-height: 19px;
+}
+
+.card-body span {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 13px;
+    line-height: 19px;
+
+}
+
+.p-img {
+    overflow: hidden;
+}
+
+.dd {
+    position: relative;
+}
+
+.card i.bi-plus-circle {
+    font-weight: 400;
+    Color: rgb(0, 120, 255);
+    font-size: 40px;
+    line-height: 60px;
+    position: absolute;
+    right: 15px;
+    bottom: 30px;
+}
+
+.slider {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7) 0% 100%), url(../images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.w {
+    width: 13%;
+}
+
+.blog-content h3 {
+    font-weight: 700;
+    Color: rgb(30, 30, 30);
+    font-size: 48px;
+    line-height: 58px;
+}
+
+.blog-content h3::after {
+    content: " ";
+    width: 45px;
+    height: 5px;
+    background-color: rgb(0, 120, 255);
+    position: relative;
+    left: 48%;
+    top: 50px;
+
+}
+
+.blog-content p {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.blog h6 {
+    background-color: rgb(0, 120, 255);
+    width: 100px;
+    text-align: center;
+    color: white;
+    border-radius: 3px;
+    padding: 7px 4px;
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 13px;
+}
+
+
+.blog .card-body {
+    position: relative;
+    bottom: 35px;
+
+}
+
+.blog .card-body a {
+    font-weight: 500;
+    Color: rgb(30, 30, 30);
+    font-size: 21px;
+    line-height: 25px;
+    transition: color 0.5s;
+}
+
+.blog .card-body a:hover {
+    color: rgb(0, 120, 255);
+    text-decoration: none;
+}
+
+.blog .card-body p.card-text {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+.blog .card-footer small img {
+    width: 30px;
+    height: 30px;
+}
+
+.blog .card-footer small a p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: rgb(30, 30, 30);
+    transition: color 0.5s;
+}
+
+.blog .card-footer small a {
+    text-decoration: none;
+}
+
+.blog .card-footer small a p:hover {
+    color: rgb(0, 120, 255);
+}
+
+.blog .card-footer div {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.blog {
+    margin-bottom: 30px;
+    padding-top: 70px;
+}
+
+.contact {
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7) 0% 100%), url(../images/overlay-bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    padding: 120px 0;
+}
+
+.contact .container {
+    background-color: white;
+    padding: 50px 40px;
+}
+
+.contact h5 {
+    font-weight: 500;
+    Color: rgb(30, 30, 30);
+    font-size: 32px;
+    line-height: 38px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.contact h5::after {
+    content: " ";
+    width: 102px;
+    height: 2.5px;
+    background-color: rgb(0, 120, 255);
+    position: absolute;
+    left: 0px;
+    top: 50px;
+
+}
+
+.butn {
+    border-radius: 30px;
+    background-color: rgb(0, 120, 255);
+    border: 4px solid transparent;
+    color: white;
+    padding: 10px 30px;
+    transition: background-color 0.5s, border 0.2s;
+    outline: 0;
+}
+
+.butn:hover {
+    background-color: #3393FF;
+    border: 4px solid rgb(196, 220, 247);
+    outline: 0;
+}
+
+.contact ul li i {
+    font-weight: 400;
+    Color: rgb(0, 120, 255);
+    font-size: 16px;
+    line-height: 32px;
+
+}
+
+.contact ul li span {
+    font-weight: 400;
+    Color: rgb(78, 78, 78);
+    font-size: 16px;
+    line-height: 32px;
+    margin-left: 10px;
+
+}
+
+ul.social li a div.c-icon i {
+    font-weight: 400;
+    color: rgb(30, 30, 30);
+    font-size: 19px;
+    line-height: 31px;
+    transition: color 1s;
+}
+
+.c-icon {
+    width: 45px;
+    height: 45px;
+    border: 3.5px solid rgb(0, 120, 255);
+    text-align: center;
+    margin-right: 10px;
+    transition: background-color 1s, border-color 1s;
+}
+
+.footer {
+    background-color: rgb(0, 98, 211);
+}
+
+.footer {
+
+    font-weight: 400;
+    Color: rgb(255, 255, 255);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.footer p span {
+    font-weight: 700;
+
+}
+
+.footer .container {
+    padding: 40px;
+}
+
+.footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.c-icon:hover {
+    background-color: rgb(0, 120, 255);
+    border-color: rgb(196, 220, 247);
+}
+
+.social a .c-icon:hover i {
+    color: white;
+}
+
+.img-1 {
+    width: 150px;
+}
+
+.img-2 {
+    width: 100px;
+}
+
+.carousel-item h4 {
+    font-weight: 600;
+    Color: rgb(255, 255, 255);
+    font-size: 22px;
+    line-height: 34px;
+}
+
+.carousel-item p {
+    font-weight: 300;
+    Color: rgb(255, 255, 255);
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
+    /* width: 70%; */
+    padding: 0 20px;
+}
+
+.carousel-indicators {
+    position: static;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.slider .container {
+    padding: 130px 0;
+}
+
+.modal {
+    --bs-modal-width: 100%
+}
+
+.modal-dialog {
+    margin: 0 auto;
+}
+.modal-body{
+    width: 65%;
+    margin: 0 auto;
+}
